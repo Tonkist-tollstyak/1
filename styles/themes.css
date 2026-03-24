@@ -1,0 +1,54 @@
+body[data-theme="dark"] {
+    background: #111;
+    color: #fff;
+}
+
+body[data-theme="light"] {
+    background: #fff;
+    color: #000;
+}
+
+body[data-theme="t1"] {
+    background: #575757;
+    color: #B7EFFF;
+}
+
+body[data-theme="t2"] {
+    background: #E2D797;
+    color: #721E1E;
+}
+
+body[data-theme="t3"] {
+    background: #FAFFBA;
+    color: #83C082;
+}
+
+body[data-theme="t4"] {
+    background: #FFED86;
+    color: #949CFF;
+}
+
+body[data-theme="t5"] {
+    background: #FF5A96;
+    color: #FFF6CF;
+}
+
+body[data-theme="t6"] {
+    background: #430119;
+    color: #FFD2EB;
+}
+
+body[data-theme="t7"] {
+    background: #815E35;
+    color: #FDFBD7;
+}
+
+body[data-theme="t8"] {
+    background: #F3FF84;
+    color: #4E0D87;
+}
+
+body[data-theme="t9"] {
+    background: #F2749B;
+    color: #CCE5FF;
+}

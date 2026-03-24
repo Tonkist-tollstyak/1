@@ -1,0 +1,19 @@
+{
+  "title": "Amazing Grace",
+  "lyrics": [
+    {
+      "line": [
+        {
+          "chord": "G",
+          "word": "Amazing"
+        },
+        { "word": "grace" },
+        {
+          "chord": "C",
+          "word": "how"
+        },
+        { "word": "sweet" }
+      ]
+    }
+  ]
+}
